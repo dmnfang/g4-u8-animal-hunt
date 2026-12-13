@@ -1,0 +1,8 @@
+{
+  "name": "animal-hunt-map-game",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build", "preview": "vite preview" },
+  "devDependencies": { "@phosphor-icons/core": "^2.1.1", "vite": "^8.4.2" }
+}
